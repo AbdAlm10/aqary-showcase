@@ -17,8 +17,8 @@
 ## فيلم الألف عقار
 
 <p align="center">
-  <a href="https://abdalm10.github.io/aqary-showcase/media/aqary-1000.mp4"><img src="docs/images/film.webp" alt="فيلم الألف عقار" width="420"></a><br>
-  <sub><a href="https://abdalm10.github.io/aqary-showcase/media/aqary-1000.mp4">شوفه كامل مع الصوت ←</a> &nbsp;·&nbsp; 28 ثانية</sub>
+  <a href="https://cdn.jsdelivr.net/gh/AbdAlm10/aqary-showcase@main/media/aqary-1000.mp4"><img src="docs/images/film.webp" alt="فيلم الألف عقار" width="420"></a><br>
+  <sub><a href="https://cdn.jsdelivr.net/gh/AbdAlm10/aqary-showcase@main/media/aqary-1000.mp4">شوفه كامل مع الصوت ←</a> &nbsp;·&nbsp; 28 ثانية</sub>
 </p>
 
 ## جولة سريعة
@@ -40,8 +40,8 @@
 ## كيف بتنشر إعلانك
 
 <p align="center">
-  <a href="https://abdalm10.github.io/aqary-showcase/media/aqary-how-to-post.mp4"><img src="docs/images/how-to-post.webp" alt="كيف تنشر عقارك على عقاري" width="80%"></a><br>
-  <sub><a href="https://abdalm10.github.io/aqary-showcase/media/aqary-how-to-post.mp4">شوف الشرح ←</a> &nbsp;·&nbsp; 45 ثانية</sub>
+  <a href="https://cdn.jsdelivr.net/gh/AbdAlm10/aqary-showcase@main/media/aqary-how-to-post.mp4"><img src="docs/images/how-to-post.webp" alt="كيف تنشر عقارك على عقاري" width="80%"></a><br>
+  <sub><a href="https://cdn.jsdelivr.net/gh/AbdAlm10/aqary-showcase@main/media/aqary-how-to-post.mp4">شوف الشرح ←</a> &nbsp;·&nbsp; 45 ثانية</sub>
 </p>
 
 ## الإصدار الجاي
