@@ -44,9 +44,7 @@
   <sub><a href="https://cdn.jsdelivr.net/gh/AbdAlm10/aqary-showcase@main/media/aqary-how-to-post.mp4">شوف الشرح ←</a> &nbsp;·&nbsp; 45 ثانية</sub>
 </p>
 
-## الإصدار الجاي
 
-<p align="center"><img src="docs/images/next.webp" alt="قريباً: احكي شو بدك، والبحث الذكي بيفهم جملتك بالعامية" width="100%"></p>
 
 ## كيف مبني
 
@@ -54,16 +52,6 @@
 
 </div>
 
-```mermaid
-flowchart LR
-  A["📱 أندرويد"] --> S
-  B["🍎 آيفون PWA"] --> S
-  C["💻 الموقع"] --> S
-  D["🛡️ لوحة الإشراف"] --> S
-  S["عقاري"] --> DB[("قاعدة البيانات")]
-  S --> M["الصور"]
-  S --> N["الإشعارات"]
-```
 
 <div dir="rtl">
 
@@ -71,8 +59,6 @@ flowchart LR
 - **البيانات والحسابات:** Supabase، وصلاحيات على مستوى كل سطر.
 - **الصور:** Cloudflare R2، قريبة وسريعة.
 - **الإشراف:** لوحة مستقلة للمراجعة والتوثيق والبلاغات.
-
-<p align="center"><img src="docs/images/code.webp" alt="الكود خاص، بس الباقي كله هون" width="100%"></p>
 
 <p align="center">
   <a href="https://aqary.store"><img src="docs/images/b-web.webp" alt="جرّب الموقع" height="52"></a>
