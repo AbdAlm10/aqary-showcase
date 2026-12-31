@@ -45,21 +45,6 @@
 </p>
 
 
-
-## كيف مبني
-
-<p align="center"><img src="docs/images/admin.webp" alt="لوحة الإشراف: مراجعة وتوثيق وبلاغات" width="100%"></p>
-
-</div>
-
-
-<div dir="rtl">
-
-- **كود واحد لكل الشاشات:** Expo و React Native، من الجوال للموقع.
-- **البيانات والحسابات:** Supabase، وصلاحيات على مستوى كل سطر.
-- **الصور:** Cloudflare R2، قريبة وسريعة.
-- **الإشراف:** لوحة مستقلة للمراجعة والتوثيق والبلاغات.
-
 <p align="center">
   <a href="https://aqary.store"><img src="docs/images/b-web.webp" alt="جرّب الموقع" height="52"></a>
   &nbsp;
